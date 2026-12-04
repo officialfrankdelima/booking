@@ -104,6 +104,11 @@
     margin-bottom: 22px;
   }
   .field:last-child{ margin-bottom: 0; }
+  .field-hint{
+    margin: 7px 0 0;
+    color: rgba(20,32,30,0.72);
+    font-size: 0.92rem;
+  }
 
   label{
     display:block;
@@ -227,8 +232,7 @@
 <header>
   <div class="eyebrow">Comedian &middot; Entertainer &middot; Storyteller</div>
   <h1>Book Frank De Lima</h1>
-  <p>Mahalo for your interest! Whether it's a corporate event, private party, or
-    class/school reunion &mdash; I'd love to hear about it.</p>
+  <p>Mahalo for your interest! Frank is based in Las Vegas, and his primary service area is Las Vegas and the surrounding area. For events elsewhere, send the location and details so he can review your request.</p>
 </header>
 
 <div class="lei" aria-hidden="true">
@@ -279,8 +283,9 @@
       </div>
 
       <div class="field">
-        <label for="location">Event Location</label>
-        <input type="text" id="location" name="event_location" placeholder="Venue, city, island">
+        <label for="location">Event Venue &amp; City</label>
+        <input type="text" id="location" name="event_location" placeholder="e.g., venue name, Las Vegas, NV">
+        <p class="field-hint">Las Vegas and nearby areas are Frank's primary service area. For an event outside the area, include the city and state; availability will be confirmed.</p>
       </div>
 
       <div class="field">
