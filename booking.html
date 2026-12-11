@@ -225,20 +225,43 @@
   @media (prefers-reduced-motion: reduce){
     *{ transition: none !important; }
   }
+  .booking-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(24px, 5vw, 56px);
+    max-width: 900px;
+    margin: 0 auto;
+  }
   .booking-artwork {
     display: block;
-    width: min(54vw, 240px);
+    flex-shrink: 0;
+    width: clamp(150px, 24vw, 235px);
     height: auto;
-    margin: 0 auto 24px;
+  }
+  .booking-header-copy {
+    max-width: 560px;
+    text-align: left;
+  }
+  @media (max-width: 640px) {
+    header { padding-top: 32px; }
+    .booking-header { flex-direction: column; gap: 20px; }
+    .booking-header-copy { text-align: center; }
+    .booking-artwork { width: 160px; }
   }
 </style>
 </head>
 <body>
 
 <header>
-  <div class="eyebrow">Comedian &middot; Entertainer &middot; Storyteller</div>
-  <h1>Book Frank De Lima</h1>
-  <p>Mahalo for your interest! Frank is based in Las Vegas, and his primary service area is Las Vegas and the surrounding area. For events elsewhere, send the location and details so he can review your request.</p>
+  <div class="booking-header">
+    <img class="booking-artwork" src="pawdagee-honu-gold-v9.webp" width="560" height="540" alt="Frank De Lima in the 702 Honu logo with the words 9th Island Pawdagee Head Quadas">
+    <div class="booking-header-copy">
+      <div class="eyebrow">Comedian &middot; Entertainer &middot; Storyteller</div>
+      <h1>Book Frank De Lima</h1>
+      <p>Mahalo for your interest! Frank is based in Las Vegas, and his primary service area is Las Vegas and the surrounding area. For events elsewhere, send the location and details so he can review your request.</p>
+    </div>
+  </div>
 </header>
 
 <div class="lei" aria-hidden="true">
@@ -248,7 +271,6 @@
 
 <main>
   <form id="bookingForm" novalidate>
-    <img class="booking-artwork" src="pawdagee-honu-gold-v9.webp" width="560" height="540" alt="Frank De Lima in the 702 Honu logo with the words 9th Island Pawdagee Head Quadas">
 
     <fieldset>
       <div class="field">
