@@ -58,7 +58,7 @@
   header{
     background: linear-gradient(180deg, var(--ocean) 0%, var(--ocean-deep) 100%);
     color: var(--parchment);
-    padding: 64px 24px 40px;
+    padding: 48px 20px 40px;
     text-align:center;
   }
   header .eyebrow{
@@ -229,25 +229,26 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: clamp(24px, 5vw, 56px);
-    max-width: 900px;
+    gap: 24px;
+    max-width: 600px;
     margin: 0 auto;
   }
   .booking-artwork {
     display: block;
     flex-shrink: 0;
-    width: clamp(150px, 24vw, 235px);
+    width: 136px;
     height: auto;
   }
   .booking-header-copy {
-    max-width: 560px;
+    flex: 1;
+    min-width: 0;
     text-align: left;
   }
   @media (max-width: 640px) {
     header { padding-top: 32px; }
-    .booking-header { flex-direction: column; gap: 20px; }
+    .booking-header { flex-direction: column; gap: 16px; }
     .booking-header-copy { text-align: center; }
-    .booking-artwork { width: 160px; }
+    .booking-artwork { width: 108px; }
   }
 </style>
 </head>
